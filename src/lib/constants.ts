@@ -1,8 +1,8 @@
 export const SITE = {
   name: "Steve Metcalf",
-  title: "Steve Metcalf — AI Futurist, Speaker & Advisor",
+  title: "Steve Metcalf — AI Strategist, Speaker & Advisor",
   description:
-    "AI Futurist, Speaker, and Advisor helping organizations harness the power of artificial intelligence. Book a speaking engagement or advisory session.",
+    "AI Strategist, Speaker, and Advisor helping organizations harness the power of artificial intelligence. Book a speaking engagement or advisory session.",
   url: "https://futury.ai",
   email: "steve@imagineai.live",
   company: "ACE Dynamics, Inc.",
@@ -17,7 +17,10 @@ export const SOCIAL = {
 export const EXTERNAL_LINKS = {
   imagineAi: "https://www.imagineai.live/",
   adLegends: "https://www.adlegends.ai/",
-  podcast: "https://ai-use-cases.onpodcastai.com/",
+  podcast: "https://podcast.imagineai.live/",
+  podcastApple: "https://podcasts.apple.com/podcast/id1722690870",
+  podcastSpotify: "https://open.spotify.com/show/6KBqOXtUqZfYN1phKvdrzc",
+  podcastYoutube: "https://youtube.com/@imagineailive",
 } as const;
 
 export const NAV_LINKS = [

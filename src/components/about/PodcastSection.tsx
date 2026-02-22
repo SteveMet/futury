@@ -12,7 +12,7 @@ export default function PodcastSection() {
     <section className="py-[length:var(--spacing-section)] bg-surface">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         <SectionHeading subtitle="Podcast">
-          AI Use Cases
+          Imagine AI
         </SectionHeading>
 
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
@@ -21,7 +21,7 @@ export default function PodcastSection() {
               <div className="overflow-hidden rounded-xl">
                 <Image
                   src="/images/podcast-photo.jpg"
-                  alt="Steve Metcalf podcast recording"
+                  alt="Imagine AI Podcast with Chris Madden and Steve Metcalf"
                   width={600}
                   height={400}
                   className="w-full rounded-xl object-cover"
@@ -33,16 +33,23 @@ export default function PodcastSection() {
 
           <FadeIn direction="right">
             <h3 className="font-heading text-[length:var(--font-size-h3)] font-bold">
-              AI Use Cases Podcast
+              Imagine AI Podcast
             </h3>
             <p className="mt-4 text-[length:var(--font-size-body)] leading-relaxed text-muted">
-              Tune in to explore real-world AI applications, cutting-edge strategies,
-              and conversations with industry leaders who are shaping the future of
-              artificial intelligence.
+              Hosted by Chris Madden and Steve Metcalf, the Imagine AI Podcast
+              features insightful interviews with CEOs and top executives from AI
+              startups and industry leaders — exploring the latest in artificial
+              intelligence and the minds driving its innovation.
             </p>
-            <div className="mt-8">
+            <div className="mt-8 flex flex-wrap gap-4">
               <Button href={EXTERNAL_LINKS.podcast} external variant="primary">
                 Listen Now
+              </Button>
+              <Button href={EXTERNAL_LINKS.podcastApple} external variant="secondary">
+                Apple Podcasts
+              </Button>
+              <Button href={EXTERNAL_LINKS.podcastSpotify} external variant="secondary">
+                Spotify
               </Button>
             </div>
           </FadeIn>
