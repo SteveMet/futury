@@ -46,7 +46,7 @@ export default function BioSection() {
               <div className="mt-6 h-px w-16 bg-accent" />
               <div className="mt-8 space-y-5 text-[length:var(--font-size-body)] leading-relaxed text-muted">
                 <p>
-                  Steve Metcalf is an AI Futurist and the driving force behind{" "}
+                  Steve Metcalf is an AI Strategist and the driving force behind{" "}
                   <a
                     href={EXTERNAL_LINKS.imagineAi}
                     target="_blank"

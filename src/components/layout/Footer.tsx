@@ -28,7 +28,7 @@ export default function Footer() {
               futury<span className="text-accent">.</span>
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-muted">
-              AI Futurist, Speaker, and Advisor helping organizations harness the power
+              AI Strategist, Speaker, and Advisor helping organizations harness the power
               of artificial intelligence.
             </p>
           </div>

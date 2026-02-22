@@ -7,7 +7,7 @@ import EmailSignup from "@/components/about/EmailSignup";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about Steve Metcalf — AI Futurist, Speaker, and Advisor helping organizations harness artificial intelligence.",
+    "Learn about Steve Metcalf — AI Strategist, Speaker, and Advisor helping organizations harness artificial intelligence.",
 };
 
 export default function AboutPage() {

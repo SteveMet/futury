@@ -52,7 +52,7 @@ export default function HeroSection() {
             variants={fadeIn}
             className="mb-6 text-sm font-medium uppercase tracking-[0.3em] text-accent"
           >
-            AI Futurist &bull; Speaker &bull; Advisor
+            AI Strategist &bull; Speaker &bull; Advisor
           </motion.p>
 
           {/* Heading */}

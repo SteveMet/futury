@@ -5,7 +5,7 @@ import { staggerContainer, fadeUp, lineGrow } from "@/lib/animations";
 import FadeIn from "@/components/ui/FadeIn";
 
 const roles = [
-  "AI Futurist",
+  "AI Strategist",
   "Keynote Speaker",
   "Strategic Advisor",
   "AI Evangelist",
@@ -48,7 +48,7 @@ export default function IntroSection() {
                 className="mb-8 h-px w-16 origin-left bg-accent"
               />
               <p className="text-lg leading-relaxed text-muted">
-                Steve Metcalf is an AI Futurist and the driving force behind{" "}
+                Steve Metcalf is an AI Strategist and the driving force behind{" "}
                 <a
                   href="https://www.imagineai.live/"
                   target="_blank"
